@@ -16,7 +16,7 @@ The project loads training and test data from CSV files, converts prices to log 
 
 <!-- Replace docs/images/amazon-ml-challenge-leaderboard.png with the hackathon leaderboard screenshot. -->
 
-![Amazon ML Challenge 2025 Leaderboard](docs/images/Amazon ML Challenge 2025 Final Rank.png)
+![Amazon ML Challenge 2025 Leaderboard](docs/images/Amazon ML Challenge 2025 Final Rank.jpg)
 
 ### Examples of Capabilities
 
